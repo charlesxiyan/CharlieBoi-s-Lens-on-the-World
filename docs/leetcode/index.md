@@ -1,7 +1,7 @@
 # ![](../assets/images/Algorithm.webp){ .heading-icon } Algorithm
 
-My Python problem-solving notebook: **229 write-ups and study notes**,
-organized into **60 daily modules** and **10 bonus modules**.
+My Python problem-solving notebook: **230 write-ups and study notes**,
+organized into **60 daily modules** and **11 bonus modules**.
 
 Each page starts with collapsible **Problem** and **Explanation** blocks.
 Open them for the statement, core idea, reasoning, hand simulations, and
@@ -118,6 +118,7 @@ Use the site search to find a problem number, title, or algorithm.
 | --- | --- |
 | [Day 41 Monotonic Stack I](day-41/index.md) | 3 |
 | [Day 42 Monotonic Stack II](day-42/index.md) | 2 |
+| [Bonus Monotonic Queue](bonus-monotonic-queue/index.md) | 1 |
 
 ## Graphs
 
