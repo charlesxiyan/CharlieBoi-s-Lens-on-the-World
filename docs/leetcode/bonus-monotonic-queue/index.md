@@ -1,4 +1,4 @@
-# Bonus Monotonic Queue
+# Bonus Monotonic Stack
 
 Python solutions and study notes by Charles.
 

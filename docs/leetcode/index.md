@@ -118,7 +118,7 @@ Use the site search to find a problem number, title, or algorithm.
 | --- | --- |
 | [Day 41 Monotonic Stack I](day-41/index.md) | 3 |
 | [Day 42 Monotonic Stack II](day-42/index.md) | 2 |
-| [Bonus Monotonic Queue](bonus-monotonic-queue/index.md) | 1 |
+| [Bonus Monotonic Stack](bonus-monotonic-queue/index.md) | 1 |
 
 ## Graphs
 

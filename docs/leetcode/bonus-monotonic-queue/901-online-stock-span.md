@@ -30,8 +30,7 @@ hide:
     Pop it and add its length, rather than inspecting its days individually.
     Continue until the stack is empty or a strictly greater price blocks the span.
 
-    Although this article is filed under Bonus Monotonic Queue, the supplied
-    implementation is a **stack**: it appends and removes only at the same end.
+    This implementation uses a **stack**: it appends and removes only at the same end.
 
     ## Algorithm Steps
 
@@ -116,4 +115,4 @@ class StockSpanner:
 
 ---
 
-[Back to Bonus Monotonic Queue](index.md) · [All Algorithm notes](../index.md)
+[Back to Bonus Monotonic Stack](index.md) · [All Algorithm notes](../index.md)
