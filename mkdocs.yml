@@ -503,7 +503,7 @@ nav:
               - "Part III — Interview Preparation":
                   - "11. Classical interview questions (13)": quant-finance/statistics/linear-regression/chapter-11.md
                   - "Advanced interview questions (20)": quant-finance/statistics/linear-regression/advanced-interview.md
-              - "Part IV — Advanced Mathematical Interview Problems (4)":
+              - "Part IV — Advanced Mathematical Interview Problems":
                   - "Proof questions": quant-finance/statistics/linear-regression/proofs.md
               - "Part V — Reference":
                   - "12. Formula cheat sheets": quant-finance/statistics/linear-regression/chapter-12.md

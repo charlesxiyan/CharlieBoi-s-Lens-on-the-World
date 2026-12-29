@@ -5,7 +5,7 @@ title: "Proof questions"
 <link rel="stylesheet" href="../series.css">
 <script defer src="../series.js"></script>
 
-[Linear Regression](index.md) · Part IV — Advanced Mathematical Interview Problems (4)
+[Linear Regression](index.md) · Part IV — Advanced Mathematical Interview Problems
 
 # Proof questions
 

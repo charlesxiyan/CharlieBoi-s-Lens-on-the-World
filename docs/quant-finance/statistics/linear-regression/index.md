@@ -36,7 +36,7 @@ Start with the conditional mean and work through estimation, inference and finan
 - [11. Classical interview questions (13)](chapter-11.md)
 - [Advanced interview questions (20)](advanced-interview.md)
 
-## Part IV — Advanced Mathematical Interview Problems (4)
+## Part IV — Advanced Mathematical Interview Problems
 
 - [Proof questions](proofs.md)
 
