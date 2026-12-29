@@ -17,7 +17,9 @@ $$X^TX=n\begin{pmatrix}1&\rho\\\rho&1\end{pmatrix},\qquad (X^TX)^{-1}=\frac1{n(1
 
 Both slope variances equal $\sigma^2/[n(1-\rho^2)]$, diverging as $|\rho|\to1$.
 
-With an intercept, regress predictor $X_j$ on the remaining predictors and let its auxiliary R-squared be $R_j^2$. By FWL its residualized sum of squares is $S_{jj}(1-R_j^2)$, where $S_{jj}=\sum_i(X_{ij}-\bar X_j)^2$. Hence
+With an intercept, regress predictor $X_j$ on the remaining predictors. Denote its auxiliary R-squared by $R_j^2$.
+
+By FWL the residualized sum of squares is $S_{jj}(1-R_j^2)$, where $S_{jj}=\sum_i(X_{ij}-\bar X_j)^2$. The resulting variance inflation is
 
 $$VIF_j=\frac1{1-R_j^2},\qquad \operatorname{Var}(\hat\beta_j\mid X)=\frac{\sigma^2}{S_{jj}}VIF_j.$$
 

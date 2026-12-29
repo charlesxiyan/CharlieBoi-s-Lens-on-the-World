@@ -11,7 +11,19 @@ title: "19. Time-Series Regression"
 
 ### 19.1 Serial correlation
 
-For $Y_t=X_t^T\beta+\varepsilon_t$, errors may follow $\varepsilon_t=\rho\varepsilon_{t-1}+u_t$, with white noise innovations and $|\rho|<1$. Stationarity gives $v=\rho^2v+\sigma_u^2$, so $v=\sigma_u^2/(1-\rho^2)$. Recursing the covariance gives $\operatorname{Corr}(\varepsilon_t,\varepsilon_{t-k})=\rho^{|k|}$. Strict exogeneity $E[\varepsilon_t\mid X_1,\ldots,X_T]=0$ preserves unbiasedness, but conventional standard errors and efficiency generally fail.
+In the model $Y_t=X_t^T\beta+\varepsilon_t$, the errors may follow an AR(1) process
+
+$$\varepsilon_t=\rho\varepsilon_{t-1}+u_t$$
+
+with white noise innovations and $|\rho|<1$. Stationarity gives $v=\rho^2v+\sigma_u^2$. Solving for the variance yields
+
+$$v=\sigma_u^2/(1-\rho^2)$$
+
+Applying the covariance recursion repeatedly gives
+
+$$\operatorname{Corr}(\varepsilon_t,\varepsilon_{t-k})=\rho^{|k|}$$
+
+Strict exogeneity, $E[\varepsilon_t\mid X_1,\ldots,X_T]=0$, preserves unbiasedness. Conventional standard errors and efficiency generally fail.
 
 <div class="lr-lab" data-lab="acf"></div>
 
@@ -25,7 +37,9 @@ HAC adjusts for heteroscedasticity and autocorrelation under appropriate asympto
 
 ### 19.3 Stationarity
 
-Weak stationarity requires $E[Y_t]=\mu$, $\operatorname{Var}(Y_t)=\sigma^2$, and $\operatorname{Cov}(Y_t,Y_{t-k})=\gamma(k)$ independent of time.
+Weak stationarity requires a constant mean and variance, $E[Y_t]=\mu$ and $\operatorname{Var}(Y_t)=\sigma^2$. The covariance depends only on the lag, independently of the date.
+
+$$\operatorname{Cov}(Y_t,Y_{t-k})=\gamma(k)$$
 
 ### 19.4 Spurious regression
 
@@ -35,7 +49,11 @@ Independent random walks $X_t=X_{t-1}+u_t$, $Y_t=Y_{t-1}+v_t$ can exhibit high s
 
 ### 19.5 Unit root and ADF
 
-Subtract $Y_{t-1}$ from $Y_t=\phi Y_{t-1}+\varepsilon_t$ to obtain $\Delta Y_t=(\phi-1)Y_{t-1}+\varepsilon_t$. The augmented regression is
+Subtract $Y_{t-1}$ from both sides of $Y_t=\phi Y_{t-1}+\varepsilon_t$ to obtain
+
+$$\Delta Y_t=(\phi-1)Y_{t-1}+\varepsilon_t$$
+
+The augmented regression is
 
 $$\Delta Y_t=c+\gamma Y_{t-1}+\sum_{j=1}^k\delta_j\Delta Y_{t-j}+\varepsilon_t.$$
 

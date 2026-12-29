@@ -26,9 +26,25 @@
 }
 .lr-lab :focus-visible,.lr-progress button:focus-visible {outline:3px solid var(--lr-c);outline-offset:2px}
 .lr-lab p {font-size:.9em;margin-bottom:0}
-.md-typeset .arithmatex {max-width:100%;overflow-x:auto;overflow-y:hidden;padding-block:.25em}
-.md-typeset span.arithmatex {display:inline-block;vertical-align:middle}
-.md-typeset mjx-container[display=true] {width:max-content;min-width:100%;margin:.5em 0!important}
+.md-typeset div.arithmatex {
+  max-width:100%;
+  overflow-x:auto;
+  margin:1.15em 0;
+  padding:.3em 0;
+  text-align:center;
+}
+.md-typeset div.arithmatex mjx-container[display=true] {
+  width:max-content;
+  min-width:100%;
+  text-align:center;
+  margin:0!important;
+}
+.md-typeset span.arithmatex {
+  display:inline-block;
+  max-width:100%;
+  overflow-x:auto;
+  vertical-align:middle;
+}
 .md-typeset details.success label {display:block;padding:.5em 0;cursor:pointer}
 @media(max-width:520px){
   .lr-lab {padding:.65em}

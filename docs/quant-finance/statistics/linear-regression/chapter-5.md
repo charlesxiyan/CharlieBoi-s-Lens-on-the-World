@@ -13,7 +13,23 @@ Under independent Gaussian errors the likelihood is
 
 $$L=(2\pi\sigma^2)^{-n/2}\exp[-Q(\beta_0,\beta_1)/(2\sigma^2)].$$
 
-The log likelihood is $-n\log(2\pi\sigma^2)/2-Q/(2\sigma^2)$. Maximizing over coefficients minimizes $Q$, giving OLS. Differentiating with respect to $v=\sigma^2$ gives $-n/(2v)+RSS/(2v^2)=0$, hence $\hat\sigma^2_{MLE}=RSS/n$ (for positive RSS). This is biased downward.
+Taking logarithms gives
+
+$$-n\log(2\pi\sigma^2)/2-Q/(2\sigma^2)$$
+
+For a fixed variance, maximizing this expression over the coefficients minimizes $Q$, giving OLS.
+
+## Estimating the variance
+
+Differentiate with respect to $v=\sigma^2$ and set the derivative to zero.
+
+$$-n/(2v)+RSS/(2v^2)=0$$
+
+For positive RSS, the solution is
+
+$$\hat\sigma^2_{MLE}=RSS/n$$
+
+This estimator is biased downward.
 
 ---
 

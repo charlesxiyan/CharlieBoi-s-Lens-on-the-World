@@ -9,7 +9,19 @@ title: "3. Gauss–Markov theorem: why OLS is BLUE"
 
 # 3. Gauss–Markov theorem: why OLS is BLUE
 
-Let $k_i=x_i/S_{xx}$ and $w_i=1/n-\bar X k_i$. Then $\hat\beta_1=\sum k_iY_i$, $\hat\beta_0=\sum w_iY_i$. Since $\sum x_i=0$ and $\sum x_iX_i=S_{xx}$, we have $\sum k_i=0$, $\sum k_iX_i=1$, $\sum w_i=1$, $\sum w_iX_i=0$. These identities establish unbiasedness by substitution of the true model.
+Define the slope weights $k_i=x_i/S_{xx}$ and the intercept weights $w_i=1/n-\bar X k_i$. Both estimates are linear combinations of the observations.
+
+$$\hat\beta_1=\sum k_iY_i,\qquad \hat\beta_0=\sum w_iY_i$$
+
+Centering gives $\sum x_i=0$ and $\sum x_iX_i=S_{xx}$. These imply the following identities for the slope weights and the intercept weights respectively.
+
+$$\sum k_i=0,\qquad \sum k_iX_i=1$$
+
+$$\sum w_i=1,\qquad \sum w_iX_i=0$$
+
+Substituting the true model into the two weighted sums now establishes unbiasedness.
+
+## Comparing variances
 
 Any other linear unbiased slope estimator has weights $k_i+d_i$ with $\sum d_i=\sum d_iX_i=0$. Consequently $\sum k_id_i=0$ and
 

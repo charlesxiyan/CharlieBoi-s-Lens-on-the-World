@@ -13,7 +13,17 @@ Under Gaussian errors, coefficient estimates and RSS are independent (Chapter 10
 
 $$\frac{\hat\beta_1-\beta_1}{s/\sqrt{S_{xx}}}\sim t_{n-2},\qquad \frac{\hat\beta_0-\beta_0}{s\sqrt{1/n+\bar X^2/S_{xx}}}\sim t_{n-2}.$$
 
-A two-sided confidence interval is estimate $\pm t_{1-\alpha/2,n-2}SE$. To test $H_0:\beta_j=b$, use $t=(\hat\beta_j-b)/SE$ and two-sided p-value $2[1-F_{t_{n-2}}(|t|)]$. For variance the exact interval is
+A two-sided confidence interval is the estimate $\pm t_{1-\alpha/2,n-2}SE$.
+
+To test $H_0:\beta_j=b$, compute the standardized statistic
+
+$$t=(\hat\beta_j-b)/SE$$
+
+The two-sided p-value is
+
+$$2[1-F_{t_{n-2}}(|t|)]$$
+
+For the error variance, the exact interval is
 
 $$\left[\frac{RSS}{\chi^2_{1-\alpha/2,n-2}},\frac{RSS}{\chi^2_{\alpha/2,n-2}}\right].$$
 

@@ -9,7 +9,41 @@ title: "1. Population regression function"
 
 # 1. Population regression function
 
-The population regression function is $m(x)=E[Y\mid X=x]$. Define $\varepsilon=Y-m(X)$. By construction, $E[\varepsilon\mid X]=0$. The tower property gives $E[\varepsilon]=0$ and, for integrable products, $E[X\varepsilon]=E[X E[\varepsilon\mid X]]=0$. Hence $\operatorname{Cov}(X,\varepsilon)=0$. The converse is false: if $X\sim N(0,1)$ and $\varepsilon=X^2-1$, then $E[X\varepsilon]=E[X^3-X]=0$, but $E[\varepsilon\mid X]=X^2-1$. Errors are unobserved deviations from the true mean; residuals are observed deviations from the fitted mean.
+The **population regression function** gives the average response at a given value of the predictor.
+
+$$m(x)=E[Y\mid X=x]$$
+
+For an individual observation, the **error** is the distance from that conditional mean, with its sign preserved.
+
+$$\varepsilon=Y-m(X)$$
+
+Because we have subtracted the conditional mean, the errors average to zero at each value of the predictor.
+
+$$E[\varepsilon\mid X]=0$$
+
+## From conditional mean to covariance
+
+Averaging over all values of the predictor gives $E[\varepsilon]=0$ by the tower property. For integrable products, we can also take the predictor outside the inner conditional expectation.
+
+$$E[X\varepsilon]=E[X E[\varepsilon\mid X]]=0$$
+
+It follows that $\operatorname{Cov}(X,\varepsilon)=0$.
+
+## Why the converse fails
+
+Suppose $X\sim N(0,1)$ and $\varepsilon=X^2-1$. The odd moments of a standard normal variable vanish, so
+
+$$E[X\varepsilon]=E[X^3-X]=0$$
+
+Yet knowing the predictor determines the error exactly.
+
+$$E[\varepsilon\mid X]=X^2-1$$
+
+The error is uncorrelated with the predictor even though its conditional mean varies with the predictor.
+
+## Errors and residuals
+
+An **error** measures the unobserved deviation from the true conditional mean. A **residual** measures the observed deviation from the fitted line. Resample below to see how the fitted line changes while the population line stays fixed.
 
 <div class="lr-lab" data-lab="population"></div>
 

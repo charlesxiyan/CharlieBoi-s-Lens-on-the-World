@@ -11,11 +11,19 @@ title: "18. Ridge, Lasso and Elastic Net"
 
 ### 18.1 Bias–variance trade-off
 
-$MSE(\hat\theta)=\operatorname{Var}(\hat\theta)+\operatorname{Bias}(\hat\theta)^2$. Introducing bias can reduce MSE. Center predictors and response; do not penalize the intercept.
+Mean squared error combines two sources of estimation error.
+
+$$MSE(\hat\theta)=\operatorname{Var}(\hat\theta)+\operatorname{Bias}(\hat\theta)^2$$
+
+Introducing bias can reduce MSE if the reduction in variance is large enough. Center the predictors and response and leave the intercept unpenalized.
 
 ### 18.2 Ridge derivation
 
-Minimize $\|Y-X\beta\|_2^2+\lambda\|\beta\|_2^2$. The gradient is $-2X^TY+2X^TX\beta+2\lambda\beta$. Therefore
+Ridge minimizes the penalized objective
+
+$$\|Y-X\beta\|_2^2+\lambda\|\beta\|_2^2$$
+
+Setting the gradient $-2X^TY+2X^TX\beta+2\lambda\beta$ to zero gives
 
 $$\hat\beta_R=(X^TX+\lambda I)^{-1}X^TY.$$
 
@@ -23,7 +31,13 @@ For positive lambda the matrix is positive definite even when X is rank deficien
 
 ### 18.3 Bias
 
-Let $A=X^TX$. Then $E[\hat\beta_R\mid X]=(A+\lambda I)^{-1}A\beta=\beta-\lambda(A+\lambda I)^{-1}\beta$, giving bias $-\lambda(A+\lambda I)^{-1}\beta$.
+Let $A=X^TX$. Taking the conditional expectation gives
+
+$$E[\hat\beta_R\mid X]=(A+\lambda I)^{-1}A\beta=\beta-\lambda(A+\lambda I)^{-1}\beta$$
+
+Subtracting the true coefficient vector leaves the bias
+
+$$-\lambda(A+\lambda I)^{-1}\beta$$
 
 ### 18.4 Variance
 
@@ -35,7 +49,17 @@ Diagonalize $A=Q\operatorname{diag}(d_j)Q^T$. Along eigenvector j, OLS variance 
 
 ### 18.5 Lasso
 
-Minimize $\|Y-X\beta\|_2^2+\lambda\sum_j|\beta_j|$. No general closed form. For orthonormal design $X^TX=I$, set $z=X^TY$. Each objective is $(\beta_j-z_j)^2+\lambda|\beta_j|$. For positive coefficient, derivative gives $z_j-\lambda/2$; for negative, $z_j+\lambda/2$; at zero the subgradient condition is $|2z_j|\le\lambda$. Thus
+Lasso minimizes
+
+$$\|Y-X\beta\|_2^2+\lambda\sum_j|\beta_j|$$
+
+There is no general closed form. For an orthonormal design $X^TX=I$, set $z=X^TY$. The objective for one coordinate becomes
+
+$$(\beta_j-z_j)^2+\lambda|\beta_j|$$
+
+For a positive coefficient the derivative gives $z_j-\lambda/2$. For a negative coefficient it gives $z_j+\lambda/2$. At zero the subgradient condition is $|2z_j|\le\lambda$.
+
+Combining the three cases gives
 
 $$\hat\beta_j=\operatorname{sign}(z_j)\max(|z_j|-\lambda/2,0).$$
 

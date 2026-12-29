@@ -9,7 +9,13 @@ title: "15. Heteroscedasticity and robust standard errors"
 
 # 15. Heteroscedasticity and robust standard errors
 
-Homoscedasticity means $\operatorname{Var}(\varepsilon_i\mid X)=\sigma^2$; heteroscedasticity allows $\sigma_i^2$. Since $\hat\beta=\beta+(X^TX)^{-1}X^T\varepsilon$, zero conditional mean still implies unbiasedness. OLS is generally no longer BLUE. For $\operatorname{Cov}(\varepsilon\mid X)=\Omega$,
+Homoscedasticity means $\operatorname{Var}(\varepsilon_i\mid X)=\sigma^2$. Heteroscedasticity allows a different variance $\sigma_i^2$ for each observation.
+
+To see why the coefficients remain unbiased, write
+
+$$\hat\beta=\beta+(X^TX)^{-1}X^T\varepsilon$$
+
+The second term has zero conditional mean. OLS is generally no longer BLUE. With $\operatorname{Cov}(\varepsilon\mid X)=\Omega$, the covariance becomes
 
 $$\operatorname{Cov}(\hat\beta\mid X)=(X^TX)^{-1}X^T\Omega X(X^TX)^{-1}.$$
 

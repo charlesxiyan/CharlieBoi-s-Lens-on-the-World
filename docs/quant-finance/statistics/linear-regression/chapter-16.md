@@ -17,7 +17,13 @@ The gradient $-2X^TWY+2X^TWX\beta$ vanishes at $X^TWX\hat\beta=X^TWY$. Thus
 
 $$\boxed{\hat\beta_{WLS}=(X^TWX)^{-1}X^TWY}.$$
 
-Transform $Y^*=W^{1/2}Y$, $X^*=W^{1/2}X$, $\varepsilon^*=W^{1/2}\varepsilon$. For $W=\Omega^{-1}$, transformed covariance is identity. WLS is OLS on transformed observations. Weights reflect assumed precision, not merely large observed residuals.
+Equivalently, transform the response, design and errors together.
+
+$$\begin{gathered}Y^*=W^{1/2}Y\\X^*=W^{1/2}X\\\varepsilon^*=W^{1/2}\varepsilon\end{gathered}$$
+
+For $W=\Omega^{-1}$, the transformed covariance is the identity. WLS is OLS on these transformed observations.
+
+Weights reflect assumed precision. A large observed residual alone does not justify a small weight.
 
 <div class="lr-lab" data-lab="weights"></div>
 

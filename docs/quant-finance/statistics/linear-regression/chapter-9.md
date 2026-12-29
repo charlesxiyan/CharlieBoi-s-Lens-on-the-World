@@ -9,9 +9,43 @@ title: "9. Confidence and prediction intervals"
 
 # 9. Confidence and prediction intervals
 
-At a fixed new predictor $X_0$, estimate the mean by $\hat m_0=\bar Y+\hat\beta_1(X_0-\bar X)$. Its error is $\bar\varepsilon+(X_0-\bar X)\sum k_i\varepsilon_i$. The terms have zero covariance, giving variance $\sigma^2h_0$, where $h_0=1/n+(X_0-\bar X)^2/S_{xx}$. The exact Gaussian mean confidence interval is $\hat m_0\pm t_{1-\alpha/2,n-2}s\sqrt{h_0}$.
+## Estimating the mean response
 
-For a new independent observation $Y_0=m_0+\varepsilon_0$, prediction error $Y_0-\hat m_0=\varepsilon_0-(\hat m_0-m_0)$ has variance $\sigma^2(1+h_0)$. The prediction interval is $\hat m_0\pm t_{1-\alpha/2,n-2}s\sqrt{1+h_0}$. Both pivots are independent of the training RSS numerator before division. Prediction intervals are wider because they include new observation noise. The unconditional prediction-error distribution (conditional on design) does not imply $Y_0\mid\hat m_0\sim N(\hat m_0,\sigma^2(1+h_0))$: the covariance of prediction error with $\hat m_0$ is $-\sigma^2h_0$.
+At a fixed predictor value $X_0$, the fitted mean is
+
+$$\hat m_0=\bar Y+\hat\beta_1(X_0-\bar X)$$
+
+Its estimation error is
+
+$$\bar\varepsilon+(X_0-\bar X)\sum k_i\varepsilon_i$$
+
+The two terms have zero covariance, so the variance is $\sigma^2h_0$ with
+
+$$h_0=1/n+(X_0-\bar X)^2/S_{xx}$$
+
+Under Gaussian errors, the exact confidence interval for the mean is
+
+$$\hat m_0\pm t_{1-\alpha/2,n-2}s\sqrt{h_0}$$
+
+## Predicting one new observation
+
+An independent observation $Y_0=m_0+\varepsilon_0$ brings a new source of noise. Its prediction error is
+
+$$Y_0-\hat m_0=\varepsilon_0-(\hat m_0-m_0)$$
+
+The additional noise raises the variance to $\sigma^2(1+h_0)$. The prediction interval is therefore wider.
+
+$$\hat m_0\pm t_{1-\alpha/2,n-2}s\sqrt{1+h_0}$$
+
+Under Gaussian errors, the numerator of each pivot is independent of the training RSS before division.
+
+## What the interval conditions on
+
+The prediction-error distribution conditional on the design does **not** imply the following conditional law for the new observation.
+
+$$Y_0\mid\hat m_0\sim N(\hat m_0,\sigma^2(1+h_0))$$
+
+The prediction error and $\hat m_0$ have covariance $-\sigma^2h_0$, so conditioning on the fitted value changes the distribution.
 
 <div class="lr-lab" data-lab="interval"></div>
 

@@ -17,7 +17,15 @@ $$\operatorname{Var}(\hat\beta_0\mid X)=\sigma^2\sum w_i^2=\sigma^2(1/n+\bar X^2
 
 $$\operatorname{Cov}(\hat\beta_0,\hat\beta_1\mid X)=\sigma^2\sum w_i k_i=-\sigma^2\bar X/S_{xx}.$$
 
-Also $\operatorname{Cov}(\hat\beta_1,\varepsilon_i\mid X)=\sigma^2 k_i$ and $\operatorname{Cov}(\hat\beta_0,\varepsilon_i\mid X)=\sigma^2w_i$. Under Gaussian errors the coefficient vector is jointly normal with mean $(\beta_0,\beta_1)^T$ and covariance given above. Joint normality does not imply independence unless covariance is zero; for example $(Z,2Z)$ is jointly Gaussian but dependent.
+The covariance of each estimate with an individual error is
+
+$$\operatorname{Cov}(\hat\beta_1,\varepsilon_i\mid X)=\sigma^2 k_i$$
+
+$$\operatorname{Cov}(\hat\beta_0,\varepsilon_i\mid X)=\sigma^2w_i$$
+
+Under Gaussian errors the coefficient vector is jointly normal with mean $(\beta_0,\beta_1)^T$ and the covariance given above.
+
+Independence also requires zero covariance. For example, $(Z,2Z)$ is jointly Gaussian but dependent.
 
 <div class="lr-lab" data-lab="spread"></div>
 
