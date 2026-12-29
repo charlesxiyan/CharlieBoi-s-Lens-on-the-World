@@ -476,6 +476,38 @@ nav:
               - "2. Samuel Flips": quant-finance/day-7/question-2.md
               - "3. Biased Coin Sequence": quant-finance/day-7/question-3.md
               - "4. Expected Value of Highest Die": quant-finance/day-7/question-4.md
+      - Statistics:
+          - quant-finance/statistics/index.md
+          - Linear Regression:
+              - quant-finance/statistics/linear-regression/index.md
+              - "Part I — Classical Linear Regression":
+                  - "1. Population regression function": quant-finance/statistics/linear-regression/chapter-1.md
+                  - "2. Simple linear regression and OLS": quant-finance/statistics/linear-regression/chapter-2.md
+                  - "3. Gauss–Markov theorem: why OLS is BLUE": quant-finance/statistics/linear-regression/chapter-3.md
+                  - "4. Variance, covariance and sampling distributions": quant-finance/statistics/linear-regression/chapter-4.md
+                  - "5. Maximum likelihood estimation": quant-finance/statistics/linear-regression/chapter-5.md
+                  - "6. Residuals and estimation of error variance": quant-finance/statistics/linear-regression/chapter-6.md
+                  - "7. Statistical inference": quant-finance/statistics/linear-regression/chapter-7.md
+                  - "8. Goodness of fit": quant-finance/statistics/linear-regression/chapter-8.md
+                  - "9. Confidence and prediction intervals": quant-finance/statistics/linear-regression/chapter-9.md
+                  - "10. Matrix formulation": quant-finance/statistics/linear-regression/chapter-10.md
+              - "Part II — Advanced Linear Regression":
+                  - "13. Multiple Linear Regression": quant-finance/statistics/linear-regression/chapter-13.md
+                  - "14. Multicollinearity and VIF": quant-finance/statistics/linear-regression/chapter-14.md
+                  - "15. Heteroscedasticity and robust standard errors": quant-finance/statistics/linear-regression/chapter-15.md
+                  - "16. Weighted Least Squares": quant-finance/statistics/linear-regression/chapter-16.md
+                  - "17. Generalized Least Squares": quant-finance/statistics/linear-regression/chapter-17.md
+                  - "18. Ridge, Lasso and Elastic Net": quant-finance/statistics/linear-regression/chapter-18.md
+                  - "19. Time-Series Regression": quant-finance/statistics/linear-regression/chapter-19.md
+                  - "20. Financial Factor Regression": quant-finance/statistics/linear-regression/chapter-20.md
+              - "Part III — Interview Preparation":
+                  - "11. Classical interview questions (13)": quant-finance/statistics/linear-regression/chapter-11.md
+                  - "Advanced interview questions (20)": quant-finance/statistics/linear-regression/advanced-interview.md
+              - "Part IV — Advanced Mathematical Interview Problems (4)":
+                  - "Proof questions": quant-finance/statistics/linear-regression/proofs.md
+              - "Part V — Reference":
+                  - "12. Formula cheat sheets": quant-finance/statistics/linear-regression/chapter-12.md
+                  - "Common pitfalls and mathematical corrections": quant-finance/statistics/linear-regression/pitfalls.md
       - Projects:
           - quant-finance/projects/index.md
   - Technical Notes:

@@ -1,0 +1,37 @@
+.lr-lab,.lr-progress {
+  --lr-a:#007c75;
+  --lr-b:#b34c09;
+  --lr-c:#6952b4;
+  padding:1em;
+  margin:1.6em 0;
+  border:1px solid var(--md-default-fg-color--lightest);
+  border-radius:.6rem;
+  background:var(--md-code-bg-color);
+  font-variant-numeric:tabular-nums;
+}
+[data-md-color-scheme=slate] .lr-lab,[data-md-color-scheme=slate] .lr-progress {
+  --lr-a:#57dbca;
+  --lr-b:#ffb876;
+  --lr-c:#c5adff;
+}
+.lr-lab small {color:var(--lr-a);font-weight:700;letter-spacing:.09em;font-size:.68em}
+.md-typeset .lr-lab h3 {margin:.35em 0 .85em;font-weight:650}
+.lr-lab svg {display:block;width:100%;max-width:38rem;margin:1em auto;font-size:15px}
+.lr-controls,.lr-progress,.lr-controls label {display:flex;align-items:center;flex-wrap:wrap;gap:.6em}
+.lr-controls label {font-size:.9em}
+.lr-controls input {accent-color:var(--lr-a);max-width:100%;min-height:32px}
+.lr-controls button,.lr-controls select,.lr-progress button {
+  background:var(--md-default-bg-color);color:var(--lr-a);border:1px solid;
+  padding:.4em .7em;border-radius:.3em;cursor:pointer;font:inherit
+}
+.lr-lab :focus-visible,.lr-progress button:focus-visible {outline:3px solid var(--lr-c);outline-offset:2px}
+.lr-lab p {font-size:.9em;margin-bottom:0}
+.md-typeset .arithmatex {max-width:100%;overflow-x:auto;overflow-y:hidden;padding-block:.25em}
+.md-typeset span.arithmatex {display:inline-block;vertical-align:middle}
+.md-typeset mjx-container[display=true] {width:max-content;min-width:100%;margin:.5em 0!important}
+.md-typeset details.success label {display:block;padding:.5em 0;cursor:pointer}
+@media(max-width:520px){
+  .lr-lab {padding:.65em}
+  .lr-lab svg {font-size:17px}
+  .lr-controls label {width:100%}
+}
